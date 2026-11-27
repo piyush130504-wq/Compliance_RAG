@@ -1,0 +1,7 @@
+{"id": "breach", "question": "What is the deadline for notifying the supervisory authority of a data breach?", "gold_evidence": ["within 72 hours"], "expected_keywords": ["72 hours"]}
+{"id": "encryption", "question": "Which encryption standards are required for personal data?", "gold_evidence": ["AES-256"], "expected_keywords": ["AES-256", "TLS"]}
+{"id": "access", "question": "How often must user access rights be reviewed?", "gold_evidence": ["reviewed quarterly"], "expected_keywords": ["quarterly"]}
+{"id": "retention", "question": "How long are customer records retained after contract termination?", "gold_evidence": ["24 months"], "expected_keywords": ["24 months"]}
+{"id": "vendor", "question": "Within what time must vendors report a security incident?", "gold_evidence": ["within 48 hours"], "expected_keywords": ["48 hours"]}
+{"id": "unanswerable1", "question": "What is the corporate tax rate for subsidiaries in Brazil?", "answerable": false}
+{"id": "unanswerable2", "question": "Does the cafeteria serve vegetarian lunch options?", "answerable": false}
